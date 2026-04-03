@@ -2,6 +2,10 @@ name: TUF-on-CI online signing
 
 permissions: {}
 
+concurrency:
+  group: online-sign
+  cancel-in-progress: true
+
 on:
   schedule:
     - cron:  '17 1,7,13,19 * * *'

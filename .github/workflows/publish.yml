@@ -2,6 +2,10 @@ name: TUF-on-CI publish
 
 permissions: {}
 
+concurrency:
+  group: publish
+  cancel-in-progress: false
+
 on:
   workflow_dispatch:
     inputs:
